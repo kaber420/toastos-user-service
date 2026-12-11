@@ -1,0 +1,23 @@
+[Unit]
+Description=ToastOS User Service
+After=toast-authd.service casaos-gateway.service
+Requires=toast-authd.service
+
+[Service]
+User=toastauth
+Group=toastauth
+ExecStartPre=/usr/bin/casaos-user-service -v
+ExecStart=/usr/bin/casaos-user-service -c /etc/casaos/user-service.conf
+Restart=always
+RestartSec=2
+Type=notify
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+StateDirectory=toastnms/user-service
+StateDirectoryMode=0750
+ReadWritePaths=/var/lib/toastnms/user-service
+
+[Install]
+WantedBy=multi-user.target

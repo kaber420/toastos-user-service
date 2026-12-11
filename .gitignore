@@ -1,0 +1,6 @@
+# Binaries and build outputs
+*.exe
+*.out
+dist/
+build/bin/
+tmp/

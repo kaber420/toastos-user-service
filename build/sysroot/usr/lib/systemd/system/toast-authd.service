@@ -1,0 +1,15 @@
+[Unit]
+Description=ToastOS Privileged Auth Broker
+After=local-fs.target
+
+[Service]
+ExecStart=/usr/bin/toast-authd -s /run/toastnms/auth.sock -r /var/run/casaos
+RuntimeDirectory=toastnms
+RuntimeDirectoryMode=0750
+RuntimeDirectoryPreserve=yes
+Restart=always
+RestartSec=2
+Type=notify
+
+[Install]
+WantedBy=multi-user.target

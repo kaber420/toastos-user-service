@@ -1,0 +1,9 @@
+#%PAM-1.0
+# ToastOS PAM profile for pwauth (web panel authentication)
+auth    required    pam_succeed_if.so user ingroup toastadmin quiet
+auth    required    pam_faillock.so preauth silent deny=5 unlock_time=600
+auth    requisite   pam_google_authenticator.so forward_pass nullok
+auth    [success=1 default=ignore] pam_unix.so nullok_secure try_first_pass
+auth    [default=die] pam_faillock.so authfail deny=5 unlock_time=600
+auth    sufficient  pam_faillock.so authsucc deny=5 unlock_time=600
+account required    pam_unix.so
