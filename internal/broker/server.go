@@ -17,7 +17,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kaber420/toastnms-user-service/internal/protocol"
+	"github.com/kaber420/toastos-user-service/internal/protocol"
 	"golang.org/x/sys/unix"
 )
 

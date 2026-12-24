@@ -21,8 +21,8 @@ import (
 	"time"
 
 	"github.com/IceWhaleTech/CasaOS-Common/utils/jwt"
-	"github.com/kaber420/toastnms-user-service/internal/broker"
-	"github.com/kaber420/toastnms-user-service/internal/protocol"
+	"github.com/kaber420/toastos-user-service/internal/broker"
+	"github.com/kaber420/toastos-user-service/internal/protocol"
 	"github.com/stretchr/testify/require"
 )
 

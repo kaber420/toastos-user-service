@@ -12,7 +12,7 @@ import (
 	"syscall"
 
 	"github.com/coreos/go-systemd/daemon"
-	"github.com/kaber420/toastnms-user-service/internal/broker"
+	"github.com/kaber420/toastos-user-service/internal/broker"
 )
 
 var (

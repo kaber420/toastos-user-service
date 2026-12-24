@@ -9,7 +9,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/kaber420/toastnms-user-service/internal/protocol"
+	"github.com/kaber420/toastos-user-service/internal/protocol"
 )
 
 type Client struct {

@@ -23,8 +23,8 @@ import (
 	"github.com/IceWhaleTech/CasaOS-Common/external"
 	"github.com/IceWhaleTech/CasaOS-Common/model"
 	"github.com/IceWhaleTech/CasaOS-Common/utils/jwt"
-	"github.com/kaber420/toastnms-user-service/internal/protocol"
-	"github.com/kaber420/toastnms-user-service/internal/totp"
+	"github.com/kaber420/toastos-user-service/internal/protocol"
+	"github.com/kaber420/toastos-user-service/internal/totp"
 )
 
 type passwdEntry struct {

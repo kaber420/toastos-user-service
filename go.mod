@@ -1,4 +1,4 @@
-module github.com/kaber420/toastnms-user-service
+module github.com/kaber420/toastos-user-service
 
 go 1.21
 

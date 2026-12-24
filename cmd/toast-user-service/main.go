@@ -15,9 +15,9 @@ import (
 
 	"github.com/coreos/go-systemd/daemon"
 	"github.com/go-ini/ini"
-	"github.com/kaber420/toastnms-user-service/internal/broker"
-	"github.com/kaber420/toastnms-user-service/internal/protocol"
-	"github.com/kaber420/toastnms-user-service/internal/server"
+	"github.com/kaber420/toastos-user-service/internal/broker"
+	"github.com/kaber420/toastos-user-service/internal/protocol"
+	"github.com/kaber420/toastos-user-service/internal/server"
 )
 
 var (
